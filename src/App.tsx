@@ -1,9 +1,8 @@
-import React, { useCallback, useContext, useEffect, useState } from "react";
+import React, { useCallback, useEffect, useState } from "react";
 import WizardProgressBar from "./components/WizardProgressContainer/WizardProgressBar";
 import { type ComponentType } from "react";
-import styles from "./App.module.css"
 import Intro from "./components/Intro/Intro";
-import { SessionContext, useSession } from "./context/SessionContext";
+import { useSession } from "./context/SessionContext";
 import Checklist from "./components/Checklist/Checklist";
 import Goals from "./components/Goals/Goals";
 import Timers from "./components/Timers/Timers";

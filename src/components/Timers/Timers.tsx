@@ -1,6 +1,6 @@
 import styles from "./Timers.module.css"
 import { SessionContext, useSession } from "../../context/SessionContext"
-import { useContext, useRef } from "react"
+import { useRef } from "react"
 
 const Timers = () => {
     const { sessionContext, setSessionContext } = useSession();

@@ -1,6 +1,5 @@
 import styles from "./Intro.module.css"
-import { SessionContext, useSession } from "../../context/SessionContext"
-import { useContext } from "react"
+import { useSession } from "../../context/SessionContext"
 
 const Intro = () => {
     const { sessionContext } = useSession();

@@ -31,7 +31,7 @@ const Work = () => {
         })()
     }, [])
 
-    const [now, setNow] = useState(Date.now())
+    const [_, setNow] = useState(Date.now())
     const resetTimerAndRefresh = (timer: Timer) => {
         resetTimer(timer)
         timer.notificationSent = false

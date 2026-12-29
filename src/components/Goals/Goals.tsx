@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react'
+import { useRef, useState } from 'react'
 import styles from "./Goals.module.css"
 import { useSession, type Goal } from '../../context/SessionContext';
 

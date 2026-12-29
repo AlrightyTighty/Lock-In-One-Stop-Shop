@@ -1,6 +1,6 @@
-import React, { useCallback, useEffect, useRef, useState, type ReactPromise, type RefObject } from 'react'
+import React, { useEffect, useRef, useState, type RefObject } from 'react'
 import styles from "./Summary.module.css"
-import { Image, Layer, Rect, Sprite, Stage } from 'react-konva'
+import { Image, Layer, Sprite, Stage } from 'react-konva'
 import Konva from 'konva'
 import kittyImageSrc from "../../assets/spritesheets/kitty-spritesheet.png"
 import doggieImageSrc from "../../assets/spritesheets/dog-spritesheet.png"
