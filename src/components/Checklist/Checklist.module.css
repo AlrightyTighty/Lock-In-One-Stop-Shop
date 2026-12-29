@@ -1,0 +1,56 @@
+.checklistSection {
+  width: 729px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.checklistContainer {
+  width: 650px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.checklist {
+  width: 100%;
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.checklistItem {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+}
+
+.checklistItem label {
+  width: 500px;
+  flex: 0 0 auto;
+}
+
+.checkbox {
+  appearance: none;
+
+  width: 30px;
+  height: 30px;
+  flex: 0 0 auto;
+  accent-color: var(--text);
+  border: 2px solid var(--text-h);
+  border-radius: 5px;
+  transition: background-color 0.5s;
+
+  background-image: url("data:image/svg+xml;base64,PHN2ZyBzdHJva2U9IiNGREQ1REUiIGZpbGw9IiNGREQ1REUiIHN0cm9rZS13aWR0aD0iMCIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGhlaWdodD0iMjAwcHgiIHdpZHRoPSIyMDBweCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMjU2IDQ0OGwtMzAuMTY0LTI3LjIxMUMxMTguNzE4IDMyMi40NDIgNDggMjU4LjYxIDQ4IDE3OS4wOTUgNDggMTE0LjIyMSA5Ny45MTggNjQgMTYyLjQgNjRjMzYuMzk5IDAgNzAuNzE3IDE2Ljc0MiA5My42IDQzLjk0N0MyNzguODgyIDgwLjc0MiAzMTMuMTk5IDY0IDM0OS42IDY0IDQxNC4wODIgNjQgNDY0IDExNC4yMjEgNDY0IDE3OS4wOTVjMCA3OS41MTYtNzAuNzE5IDE0My4zNDgtMTc3LjgzNiAyNDEuNjk0TDI1NiA0NDh6Ij48L3BhdGg+PC9zdmc+");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 60%;
+}
+
+.checkbox:checked {
+  background-color: var(--text-h);
+}

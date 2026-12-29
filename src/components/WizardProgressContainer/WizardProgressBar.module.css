@@ -1,0 +1,61 @@
+.wizardProgressContainer {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+.wizardProgressBar {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-start;
+  width: fit-content;
+  list-style: none;
+  width: 20rem;
+  padding: 0;
+}
+
+.wizardProgressItem {
+  flex: 0 0 auto;
+  font-size: 0.5rem;
+  transition: 1s;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.wizardProgressStageNumber {
+  border-radius: 100%;
+  width: 1rem;
+  height: 1rem;
+  display: inline-grid;
+  place-items: center;
+  margin: 0.25rem auto;
+  transition: 1s;
+}
+
+.wizardProgressStageNumber.complete {
+  background-color: var(--text-h);
+  color: var(--text-button);
+}
+
+.wizardProgressStageNumber.incomplete {
+  background-color: #fff;
+  color: var(--text-h);
+}
+
+.wizardProgressStageName {
+  color: var(--text-h);
+  margin: 0 auto;
+  font-weight: bold;
+  transition: 1s;
+}
+
+.wizardProgressStageName.active {
+  opacity: 100%;
+}
+
+.wizardProgressStageName.inactive {
+  opacity: 0%;
+}

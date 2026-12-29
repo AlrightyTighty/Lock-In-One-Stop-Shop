@@ -1,0 +1,50 @@
+.timersSection {
+  width: 729px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.timersHeader {
+  font-size: 1.25rem;
+  color: var(--text-h);
+  margin: 0 auto;
+}
+
+.timerLine {
+  color: var(--text);
+  font-size: 0.75 rem;
+  font-weight: bold;
+  margin: 0 auto;
+}
+
+.timerList {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.timerLine input {
+  field-sizing: content;
+  padding: 0;
+  border: 0;
+  appearance: none;
+  font-size: 0.75rem;
+  background-color: var(--text);
+  border-radius: 5px;
+  padding: 0 5px;
+  font-family: inherit;
+  font-weight: bold;
+  color: var(--bg);
+}
+
+.timerLine input[type="number"]:not(:focus) {
+  appearance: textfield;
+}
+
+.timerLine input[type="number"]:not(:focus)::-webkit-inner-spin-button,
+.timerLine input[type="number"]:not(:focus)::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}

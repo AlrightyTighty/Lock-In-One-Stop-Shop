@@ -1,0 +1,92 @@
+:root {
+  --text: #d87d97;
+  --text-h: #9a1831;
+  --bg: #fdd5de;
+  --border: #d87d97;
+  --text-button: #fff;
+  --text-preview: #e9b2b2;
+  font-size: 32px;
+  font-family: sour-gummy, sans-serif;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+}
+
+@font-face {
+  font-family: sour-gummy;
+  src: url(assets/fonts/SourGummy-VariableFont_wdth\,wght.ttf);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+}
+
+.screen-center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 20px;
+}
+
+.title-text {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--text-h);
+  margin: 0 auto;
+}
+
+.body-text {
+  font-size: 1rem;
+  color: var(--text);
+  font-weight: bold;
+}
+
+.body-text.center {
+  text-align: center;
+}
+
+.capsule {
+  border-radius: 9999px;
+}
+
+input[type="submit"],
+button {
+  background-color: var(--text-h);
+  color: var(--text-button);
+  border: none;
+  font-size: 1rem;
+  font-family: sour-gummy, sans-serif;
+  font-weight: bold;
+  transition: opacity 0.25s linear;
+}
+
+input[type="submit"],
+button.main-button {
+  padding: 0 10px;
+}
+
+input[type="submit"]:hover,
+button:hover {
+  cursor: pointer;
+}
+
+input[type="submit"]:disabled,
+button:disabled {
+  opacity: 0.5;
+}
+
+input[type="submit"]:disabled:hover,
+button:disabled:hover {
+  cursor: not-allowed;
+}
+
+.no-vertical-margin {
+  margin: 0 auto;
+}

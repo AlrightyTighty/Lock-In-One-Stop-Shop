@@ -1,0 +1,6 @@
+.introSection {
+  width: 729px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}

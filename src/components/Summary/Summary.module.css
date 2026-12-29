@@ -1,0 +1,33 @@
+.titleText {
+  color: var(--text-h);
+  font-size: 2rem;
+}
+
+.checklist {
+  width: 100%;
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.checklistItem {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+}
+
+.checklistItem label {
+  width: 500px;
+  flex: 0 0 auto;
+}
+
+.checklistContainer {
+  width: 650px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin: 20px 0;
+}
